@@ -1,0 +1,31 @@
+
+=== /data/data/com.termux/files/home/husky-gsc-integration ===
+From https://github.com/mikethi/husky-gsc-integration
+ * branch            main       -> FETCH_HEAD
+LOCAL COMMITS AHEAD: 0
+REMOTE COMMITS AHEAD: 0
+STATUS: ALREADY SYNCHRONIZED
+UNCOMMITTED LOCAL CHANGES: NONE
+LOCAL HEAD: ee68442575f2a843327dffaab60eb1735256850f
+
+=== /data/data/com.termux/files/home/mikethi-linux-omamobile ===
+From https://github.com/mikethi/linux-omamobile
+ * branch                omamobile  -> FETCH_HEAD
+LOCAL COMMITS AHEAD: 0
+REMOTE COMMITS AHEAD: 0
+STATUS: ALREADY SYNCHRONIZED
+UNCOMMITTED LOCAL CHANGES: NONE
+LOCAL HEAD: 849f06337934443e7d9858eb92cd21241cb2d7f0
+
+=== /data/data/com.termux/files/home/omamobile-gsc-github-work/repo ===
+From https://github.com/mikethi/omamobile
+ * branch              work/husky-gsc-integration-20261215 -> FETCH_HEAD
+STATUS: REMOTE BRANCH MISSING
+
+=== /data/data/com.termux/files/home/husky-ufs-online-20261210T081133Z/sources/omamobile ===
+From https://github.com/mikethi/omamobile
+ * branch              test/omarchy-reboot-coordinator-policy-20261214T052108Z -> FETCH_HEAD
+STATUS: REMOTE BRANCH MISSING
+
+=== FINAL RESULT ===
+PARTIAL: CHECK REPOSITORY RESULTS ABOVE
