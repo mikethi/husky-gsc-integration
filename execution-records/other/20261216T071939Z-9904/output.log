@@ -1,0 +1,18 @@
+
+=== /data/data/com.termux/files/home/omamobile-gsc-github-work/repo ===
+STATUS: UNCOMMITTED CHANGES - NOT PUSHED
+?? docs/husky-gsc-integration.md
+
+=== /data/data/com.termux/files/home/husky-ufs-online-20261210T081133Z/sources/omamobile ===
+STATUS: UNCOMMITTED CHANGES - NOT PUSHED
+ M packages/omamobile-omarchy/test/all
+ M packages/omamobile-omarchy/test/update.sh
+?? packages/omamobile-omarchy/test/reboot-coordinator-policy.sh
+?? packages/omamobile-omarchy/test/update.sh.backup-20261214T060634Z
+?? packages/omamobile-omarchy/test/update.sh.bak-20261214T070232Z
+?? packages/omamobile-omarchy/test/update.sh.bak-20261214T070324Z
+?? packages/omamobile-omarchy/test/update.sh.bak-20261214T070401Z
+?? packages/omamobile-omarchy/test/update.sh.bak-newline-20261214T070441Z
+
+=== RESULT ===
+PARTIAL - REVIEW THE REPOSITORY RESULTS ABOVE
