@@ -1,0 +1,43 @@
+
+=== /data/data/com.termux/files/home/omamobile-gsc-github-work/repo ===
+[work/husky-gsc-integration-20261215 604e22f6] Publish local Omamobile work
+ 1 file changed, 207 insertions(+)
+ create mode 100644 docs/husky-gsc-integration.md
+From https://github.com/mikethi/omamobile
+ * [new branch]        work/husky-gsc-integration-20261215 -> origin/work/husky-gsc-integration-20261215
+LOCAL AHEAD: 1
+REMOTE AHEAD: 0
+To https://github.com/mikethi/omamobile.git
+   af1fce7d..604e22f6  HEAD -> work/husky-gsc-integration-20261215
+PUSH: SUCCESS
+BRANCH: work/husky-gsc-integration-20261215
+HEAD: 604e22f6ce72aac41cc7d5ec286edf12fb8c40df
+SELECTED FILES:
+A	docs/husky-gsc-integration.md
+OTHER WORKING TREE CHANGES (not committed):
+
+=== /data/data/com.termux/files/home/husky-ufs-online-20261210T081133Z/sources/omamobile ===
+[test/omarchy-reboot-coordinator-policy-20261214T052108Z 11affef6] Publish local Omamobile work
+ 3 files changed, 231 insertions(+), 136 deletions(-)
+ create mode 100644 packages/omamobile-omarchy/test/reboot-coordinator-policy.sh
+From https://github.com/mikethi/omamobile
+ * [new branch]        test/omarchy-reboot-coordinator-policy-20261214T052108Z -> origin/test/omarchy-reboot-coordinator-policy-20261214T052108Z
+LOCAL AHEAD: 1
+REMOTE AHEAD: 0
+To https://github.com/mikethi/omamobile.git
+   af1fce7d..11affef6  HEAD -> test/omarchy-reboot-coordinator-policy-20261214T052108Z
+PUSH: SUCCESS
+BRANCH: test/omarchy-reboot-coordinator-policy-20261214T052108Z
+HEAD: 11affef6aa288a2cdfecf27fadcabc4d2d06cf4f
+SELECTED FILES:
+M	packages/omamobile-omarchy/test/all
+A	packages/omamobile-omarchy/test/reboot-coordinator-policy.sh
+M	packages/omamobile-omarchy/test/update.sh
+OTHER WORKING TREE CHANGES (not committed):
+?? packages/omamobile-omarchy/test/update.sh.backup-20261214T060634Z
+?? packages/omamobile-omarchy/test/update.sh.bak-20261214T070232Z
+?? packages/omamobile-omarchy/test/update.sh.bak-20261214T070324Z
+?? packages/omamobile-omarchy/test/update.sh.bak-20261214T070401Z
+?? packages/omamobile-omarchy/test/update.sh.bak-newline-20261214T070441Z
+
+BOTH OMAMOBILE CHECKOUTS PROCESSED
