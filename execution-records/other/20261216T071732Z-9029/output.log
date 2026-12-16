@@ -1,0 +1,35 @@
+
+=== REPOSITORY: /data/data/com.termux/files/home/husky-gsc-integration ===
+From https://github.com/mikethi/husky-gsc-integration
+ * branch            main       -> FETCH_HEAD
+[main 6f9a3cc] Document Termux capture and sync runner
+ 1 file changed, 56 insertions(+)
+ create mode 100644 docs/termux-runner-capture-sync.md
+DOCUMENT: ADDED
+To https://github.com/mikethi/husky-gsc-integration.git
+   2edef44..6f9a3cc  HEAD -> main
+BRANCH: main
+LOCAL: UPDATED
+GITHUB: PUSHED
+HEAD: 6f9a3ccaa4e280a4e8c2c89db03b93f6a1e24956
+DOCUMENT SHA256: fa913a5c59a598485714a88f38057c1aebeb2134a9ae709c16abac8f3b25d112  /data/data/com.termux/files/home/husky-gsc-integration/docs/termux-runner-capture-sync.md
+
+=== REPOSITORY: /data/data/com.termux/files/home/mikethi-linux-omamobile ===
+From https://github.com/mikethi/linux-omamobile
+ * branch                omamobile  -> FETCH_HEAD
+[omamobile 849f06337] Document Termux capture and sync runner
+ 1 file changed, 56 insertions(+)
+ create mode 100644 docs/termux-runner-capture-sync.md
+DOCUMENT: ADDED
+To https://github.com/mikethi/linux-omamobile.git
+   d51b3a869..849f06337  HEAD -> omamobile
+BRANCH: omamobile
+LOCAL: UPDATED
+GITHUB: PUSHED
+HEAD: 849f06337934443e7d9858eb92cd21241cb2d7f0
+DOCUMENT SHA256: fa913a5c59a598485714a88f38057c1aebeb2134a9ae709c16abac8f3b25d112  /data/data/com.termux/files/home/mikethi-linux-omamobile/docs/termux-runner-capture-sync.md
+
+=== REPOSITORY: /data/data/com.termux/files/home/omamobile-gsc-github-work/repo ===
+From https://github.com/mikethi/omamobile
+ * branch              work/husky-gsc-integration-20261215 -> FETCH_HEAD
+ERROR: Remote branch not found: work/husky-gsc-integration-20261215
